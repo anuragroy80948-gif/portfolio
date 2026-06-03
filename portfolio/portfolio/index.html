@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =====================================================
+       SEO META  ← update these
+       ===================================================== -->
+  <title>Anurag Roy — Frontend Engineer</title>
+  <meta name="description" content="Frontend engineer specialising in React, Next.js, and design systems. Based in Indore, India." />
+  <meta name="author" content="Anurag Roy" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Anurag Roy — Frontend Engineer" />
+  <meta property="og:description" content="Building fast, accessible, and visually stunning web interfaces." />
+  <meta property="og:type"        content="website" />
+  <!-- <meta property="og:image" content="assets/og-image.png" /> -->
+  <!-- <meta property="og:url"   content="https://yoursite.com" /> -->
+
+  <!-- Favicon  ← swap with your own -->
+  <!-- <link rel="icon" href="assets/favicon.ico" /> -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor"      id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Scroll progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- =====================================================
+       NAVIGATION
+       ===================================================== -->
+  <nav id="navbar">
+    <!-- Logo / monogram  ← change initials here -->
+    <a href="#hero" class="nav-logo">A.R.</a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Mobile hamburger -->
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- CTA button  ← update href to your email -->
+    <a href="mailto:anuragroy80948@gmail.com" class="nav-cta">Hire Me</a>
+  </nav>
+
+
+  <!-- =====================================================
+       HERO
+       ===================================================== -->
+  <section id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+
+    <!-- Label  ← update role -->
+    <div class="hero-label">Frontend Engineer</div>
+
+    <!-- Headline  ← customise freely -->
+    <h1 class="hero-title">
+      Building<br>
+      <em>Coding</em><br>
+      Experiences
+    </h1>
+
+    <!-- Subtext  ← update specialisms -->
+    <p class="hero-sub">
+      I build <strong>fast, accessible, and visually stunning</strong> web interfaces
+      that users love and businesses trust. Specialising in React, Next.js, and design systems.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact"  class="btn-secondary">Let's Talk <span>→</span></a>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       STATS BAR  ← update data-target numbers
+       ===================================================== -->
+  <div class="stats-bar">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="1">0</div>
+      <div class="stat-label">Years of Experience</div>
+    </div>
+    <div class="stat-item reveal delay-1">
+      <div class="stat-num" data-target="6">0</div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+    <div class="stat-item reveal delay-2">
+      <div class="stat-num" data-target="3">0</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+    <div class="stat-item reveal delay-3">
+      <div class="stat-num" data-target="12">0</div>
+      <div class="stat-label">Open Source Contributions</div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       MARQUEE  ← add/remove items as needed
+       ===================================================== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marquee">
+      <!-- Items are duplicated to create seamless loop -->
+      <div class="marquee-item">React.js</div>
+      <div class="marquee-item">Next.js</div>
+      <div class="marquee-item">TypeScript</div>
+      <div class="marquee-item">Tailwind CSS</div>
+      <div class="marquee-item">Node.js</div>
+      <div class="marquee-item">Performance</div>
+      <div class="marquee-item">Accessibility</div>
+      <!-- Duplicate set for seamless loop -->
+      <div class="marquee-item">React.js</div>
+      <div class="marquee-item">Next.js</div>
+      <div class="marquee-item">TypeScript</div>
+      <div class="marquee-item">Tailwind CSS</div>
+      <div class="marquee-item">Node.js</div>
+      <div class="marquee-item">Performance</div>
+      <div class="marquee-item">Accessibility</div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       ABOUT
+       ===================================================== -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+
+        <!-- Text column  ← update bio -->
+        <div class="about-text reveal-left">
+          <div class="section-tag">About Me</div>
+          <h2 class="section-title">I turn ideas into <em>elegant</em> interfaces</h2>
+          <p>
+            Hey, I'm <strong>Anurag Roy</strong> — a frontend engineer based in Indore, India.
+            I build web products that sit at the intersection of beautiful design and
+            rock-solid engineering.
+          </p>
+          <p>
+            When I'm not pushing pixels, I'm contributing to open source, writing about
+            <strong>frontend development</strong>, or obsessing over web performance metrics.
+          </p>
+        </div>
+
+        <!-- Photo / initials column -->
+        <div class="about-img-wrap reveal-right">
+          <div class="about-corner corner-tl"></div>
+          <div class="about-corner corner-br"></div>
+          <div class="about-img-frame">
+            <!--
+              Option A – show your photo:
+              <img src="assets/photo.jpg" alt="Anurag Roy" />
+
+              Option B – keep the initials placeholder (default):
+            -->
+            <div class="initials">AR</div>
+          </div>
+          <!-- Badge  ← update years -->
+          <div class="about-badge">
+            <strong>1+</strong>
+            Years of<br>Frontend Dev
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SKILLS  ← add/remove .skill-category blocks as needed
+       ===================================================== -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="skills-header reveal">
+        <div>
+          <div class="section-tag">Expertise</div>
+          <h2 class="section-title">My <em>Toolkit</em></h2>
+        </div>
+        <p class="skills-desc">
+          A curated set of technologies I rely on to deliver fast, scalable,
+          and accessible user interfaces.
+        </p>
+      </div>
+
+      <div class="skill-categories">
+
+        <div class="skill-category reveal delay-1">
+          <span class="skill-cat-icon">⚛️</span>
+          <div class="skill-cat-name">Frontend Core</div>
+          <ul class="skill-tags">
+            <li class="skill-tag">React.js</li>
+            <li class="skill-tag">Next.js</li>
+            <li class="skill-tag">TypeScript</li>
+            <li class="skill-tag">Vue.js</li>
+            <li class="skill-tag">HTML5</li>
+            <li class="skill-tag">CSS3</li>
+            <li class="skill-tag">JavaScript ES2024</li>
+          </ul>
+        </div>
+
+        <div class="skill-category reveal delay-2">
+          <span class="skill-cat-icon">🗄️</span>
+          <div class="skill-cat-name">Backend &amp; APIs</div>
+          <ul class="skill-tags">
+            <li class="skill-tag">Node.js</li>
+            <li class="skill-tag">Express.js</li>
+            <li class="skill-tag">tRPC</li>
+            <li class="skill-tag">REST APIs</li>
+            <li class="skill-tag">GraphQL</li>
+            <li class="skill-tag">Prisma ORM</li>
+            <li class="skill-tag">PostgreSQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-category reveal delay-3">
+          <span class="skill-cat-icon">☁️</span>
+          <div class="skill-cat-name">Cloud &amp; DevOps</div>
+          <ul class="skill-tags">
+            <li class="skill-tag">Vercel</li>
+            <li class="skill-tag">AWS S3 / EC2</li>
+            <li class="skill-tag">GitHub Actions</li>
+            <li class="skill-tag">Netlify</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       EXPERIENCE  ← duplicate .timeline-item for each job
+       ===================================================== -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="reveal" style="margin-bottom: 72px;">
+        <div class="section-tag">Journey</div>
+        <h2 class="section-title">Work <em>Experience</em></h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2023 — Present</div>
+          <div class="timeline-role">Senior Frontend Engineer</div>
+          <div class="timeline-company">Razorpay — Remote, Bangalore</div>
+          <div class="timeline-desc">
+            Led the frontend architecture of Razorpay's merchant dashboard, improving Time
+            to Interactive by 38% through code splitting and lazy loading. Designed and shipped
+            a component library used across 4 internal products, reducing UI inconsistencies by 65%.
+          </div>
+          <ul class="timeline-skills-used">
+            <li>React</li><li>TypeScript</li><li>Next.js</li><li>Turborepo</li><li>Storybook</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jun 2021 — Dec 2022</div>
+          <div class="timeline-role">Frontend Developer</div>
+          <div class="timeline-company">Postman — Pune, India</div>
+          <div class="timeline-desc">
+            Built and maintained key features of the API documentation portal, including a
+            real-time code preview engine. Implemented e2e testing coverage from 0 % to 72 %.
+          </div>
+          <ul class="timeline-skills-used">
+            <li>Vue.js</li><li>JavaScript</li><li>CSS Modules</li><li>Cypress</li><li>Figma</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Aug 2020 — May 2021</div>
+          <div class="timeline-role">Junior Frontend Developer</div>
+          <div class="timeline-company">Freelance &amp; Agencies — Bhopal, India</div>
+          <div class="timeline-desc">
+            Developed client websites and landing pages for 15+ businesses across e-commerce,
+            healthcare, and fintech. Handled full lifecycle from design collaboration to deployment.
+          </div>
+          <ul class="timeline-skills-used">
+            <li>HTML/CSS</li><li>JavaScript</li><li>WordPress</li><li>React</li><li>Vercel</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECTS  ← duplicate .project-card blocks as needed
+       ===================================================== -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-tag">Selected Work</div>
+        <h2 class="section-title">Projects That <em>Matter</em></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Featured (spans 2 columns) -->
+        <div class="project-card featured">
+          <div class="project-img">
+            <div class="mockup">
+              ████████████████<br>
+              ██ Dashboard ████<br>
+              ████████████████<br>
+              ▓▓▓▓▓▓  ▓▓▓▓▓▓▓<br>
+              ▓▓▓▓▓▓  ▓▓▓▓▓▓▓<br>
+              ████████████████
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-card-glow"></div>
+            <span class="project-status live">Live</span>
+            <div class="project-num">01 — Featured</div>
+            <div class="project-title">FinFlow — Real-time Analytics Dashboard</div>
+            <div class="project-desc">
+              A high-performance financial analytics platform with live data streaming,
+              complex visualisations, role-based access, and a design system spanning 80+ components.
+            </div>
+            <ul class="project-tech">
+              <li>Next.js 14</li><li>TypeScript</li><li>D3.js</li><li>WebSockets</li><li>Prisma</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Site →</a>
+              <a href="#" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Regular card -->
+        <div class="project-card">
+          <div class="project-card-glow"></div>
+          <span class="project-status live">Live</span>
+          <div class="project-num">02</div>
+          <div class="project-title">NovaCMS — Headless Content Platform</div>
+          <div class="project-desc">
+            Custom headless CMS with WYSIWYG editor, image optimisation pipeline, and dynamic
+            routing for 10 k+ pages with a 99 Lighthouse score.
+          </div>
+          <ul class="project-tech">
+            <li>Next.js</li><li>Sanity.io</li><li>Tailwind</li><li>Vercel</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Live →</a>
+            <a href="#" class="project-link">Code →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card-glow"></div>
+          <span class="project-status dev">Open Source</span>
+          <div class="project-num">03</div>
+          <div class="project-title">UIKit Pro — Component Library</div>
+          <div class="project-desc">
+            Open-source, fully accessible component library with 60+ components, dark/light theming,
+            keyboard navigation, and comprehensive Storybook documentation.
+          </div>
+          <ul class="project-tech">
+            <li>React</li><li>Radix UI</li><li>TypeScript</li><li>Storybook</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Docs →</a>
+            <a href="#" class="project-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card-glow"></div>
+          <span class="project-status live">Live</span>
+          <div class="project-num">04</div>
+          <div class="project-title">Luminary — E-commerce Platform</div>
+          <div class="project-desc">
+            Full-featured e-commerce experience with cart management, Razorpay integration,
+            wishlist, product filters, and admin dashboard. Handles 2 k+ concurrent users.
+          </div>
+          <ul class="project-tech">
+            <li>React</li><li>Node.js</li><li>MongoDB</li><li>Razorpay</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Demo →</a>
+            <a href="#" class="project-link">Code →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       CONTACT  ← update email + social links
+       ===================================================== -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-bg-text">LET'S BUILD</div>
+      <div class="contact-content">
+        <div class="reveal">
+          <div class="section-tag" style="justify-content: center; margin-bottom: 20px;">Get in Touch</div>
+          <h2 class="contact-title">Have a project<br>in <em>mind?</em></h2>
+          <p class="contact-desc">
+            I'm currently open to freelance work and full-time opportunities.
+            If you have a project that needs great frontend engineering, I'd love to hear about it.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:anuragroy80948@gmail.com" class="contact-link primary">✉ anuragroy80948@gmail.com</a>
+            <span class="contact-divider"></span>
+            <!-- Update these hrefs -->
+            <a href="https://linkedin.com/in/yourhandle" class="contact-link" target="_blank" rel="noopener">in LinkedIn</a>
+            <a href="https://github.com/yourhandle"      class="contact-link" target="_blank" rel="noopener">⌥ GitHub</a>
+            <a href="https://twitter.com/yourhandle"     class="contact-link" target="_blank" rel="noopener">𝕏 Twitter</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer>
+    <p>© 2026 Anurag Roy. All rights reserved.</p>
+    <div class="footer-logo">A.R.</div>
+    <p>Designed &amp; built with ♥ in Indore</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
